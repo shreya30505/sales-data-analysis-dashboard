@@ -1,0 +1,16 @@
+order_id,date,product,category,quantity,unit_price,unit_cost,region
+101,2026-01-05,Laptop,Electronics,2,45000,35000,West
+102,2026-01-08,Mouse,Accessories,10,500,250,West
+103,2026-01-12,Keyboard,Accessories,5,1200,600,North
+104,2026-01-15,Monitor,Electronics,3,12000,9000,South
+105,2026-02-02,Laptop,Electronics,1,45000,35000,East
+106,2026-02-06,Mouse,Accessories,15,500,250,North
+107,2026-02-10,Printer,Electronics,2,8500,6500,West
+108,2026-02-14,Keyboard,Accessories,8,1200,600,South
+109,2026-03-03,Monitor,Electronics,4,12000,9000,East
+110,2026-03-07,Laptop,Electronics,3,45000,35000,North
+111,2026-03-11,Mouse,Accessories,20,500,250,South
+112,2026-03-18,Printer,Electronics,1,8500,6500,West
+113,2026-03-20,Keyboard,Accessories,6,1200,600,East
+114,2026-04-02,Laptop,Electronics,2,45000,35000,South
+115,2026-04-08,Monitor,Electronics,5,12000,9000,West
